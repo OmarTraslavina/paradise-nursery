@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1c1c1c;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+/* Imagen de fondo de la página de inicio */
+.landing-page {
+  min-height: 100vh;
+  background-image: url('./assets/background.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  transition: opacity 0.4s ease;
+}
+
+.landing-page.fade-out {
+  display: none;
+}
+
+.background-overlay {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+  background-color: rgba(0, 0, 0, 0.35);
+}
+
+.landing-content {
+  text-align: center;
+  color: #fff;
+}
+
+.landing-content h1 {
+  font-size: 3rem;
+  margin: 0 0 12px;
+}
+
+.landing-content p {
+  font-size: 1.3rem;
+  margin: 16px 0 28px;
+}
+
+.divider {
+  width: 120px;
+  height: 4px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 2px;
+}
+
+.get-started-button {
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #1f5130;
+  background-color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.get-started-button:hover {
+  background-color: #e3f3e6;
+}
+
+.get-started-button:focus-visible,
+.product-button:focus-visible,
+.nav-link:focus-visible,
+.cart-item-button:focus-visible,
+.cart-item-delete:focus-visible {
+  outline: 3px solid #ffcc00;
+  outline-offset: 2px;
+}
+
+.aboutus-container {
+  width: 100%;
+  max-width: 800px;
+}
+
+.product-list-container {
+  min-height: 100vh;
+  background-color: #f4f8f4;
+}
